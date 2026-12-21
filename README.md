@@ -1,5 +1,7 @@
 # Tétouan Sephardic Circumcision Register (1881–1940)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25467494.svg)](https://doi.org/10.5281/zenodo.25467494)
+
 **[Leer en español (README.es.md)](README.es.md)**
 
 ## Overview & Source Attribution

@@ -1,5 +1,7 @@
 # Registro de Circuncisiones de la Comunidad Sefardí de Tetuán (1881–1940)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25467494.svg)](https://doi.org/10.5281/zenodo.25467494)
+
 **[Read in English (README.md)](README.md)**
 
 ## Descripción y Atribución de la Fuente
