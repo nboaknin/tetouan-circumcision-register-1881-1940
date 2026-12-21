@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it using these metadata."
+title: "Tétouan Sephardic Circumcision Register (1881–1940): Machine-Digitized Community Dataset"
+authors:
+  - family-names: Boaknin
+    given-names: Nicolas
+version: "1.0.0"
+date-released: "2026-12-20"
+license: CC0-1.0
+keywords:
+  - Sephardic genealogy
+  - Tétouan
+  - Morocco
+  - circumcision register
+  - Haketía
+  - Solitreo
+  - BVPB
+  - Jewish history
+references:
+  - type: book
+    title: "Registro de circuncisiones de la comunidad sefardí de Tetuán (1881–1940)"
+    authors:
+      - family-names: "Vidal Ha-Serfaty"
+        given-names: "Yishaq"
+    url: "https://bvpb.mcu.es/es/consulta/registro.do?id=469476"
